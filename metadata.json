@@ -1,0 +1,6 @@
+{
+  "name": "QR Creds",
+  "description": "Free, private offline QR code generator with custom branding, logos, Wi-Fi, vCard, and login credential passes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

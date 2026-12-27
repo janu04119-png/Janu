@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">QR Creds</string>
+    <string name="tab_create">Create</string>
+    <string name="tab_saved">Saved</string>
+    <string name="tab_identity">Identity</string>
+    <string name="app_tagline">Free Offline QR Studio</string>
+    <string name="cd_qr_preview">Generated QR code preview</string>
+    <string name="cd_expand_qr">Open full-screen scan view</string>
+    <string name="cd_brand_logo">Organization brand logo</string>
+    <string name="cd_empty_vault">Illustration of saved QR credential passes</string>
+</resources>
